@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Belimac Clinic</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#1A2844">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#1A2844;color:#F3EEDD;font-family:system-ui,sans-serif;text-align:center}img{width:128px;height:128px;border-radius:28px}a{color:#1A2844;background:#C4A052;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none}p{margin:0;opacity:.8;font-size:14px;max-width:300px}</style></head>
+<body><img src="icon-192.png" alt=""><h1 style="margin:0;font-size:22px">Belimac Clinic</h1><a id="go" href="https://claude.ai/artifact/TfsbHfmhXrP9aUA78JwtwX">Open Belimac Clinic</a><p id="tip"></p>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+// opened from the app drawer: go straight to the app; in the browser: show how to install
+if (standalone) location.replace("https://claude.ai/artifact/TfsbHfmhXrP9aUA78JwtwX");
+else document.getElementById("tip").textContent = "To put this in your app drawer: Chrome menu (⋮) → Install app. Then open it from the drawer.";
+</script></body></html>
